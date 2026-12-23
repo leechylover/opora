@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Знак Opora для splash-экрана: те же кольца, что и в иконке. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <path
+        android:pathData="M80,80 m-45.4,0 a45.4,45.4 0 1,0 90.8,0 a45.4,45.4 0 1,0 -90.8,0"
+        android:strokeColor="#A7C2A0"
+        android:strokeWidth="7.7"
+        android:fillColor="#00000000" />
+
+    <path
+        android:pathData="M80,80 m-27.5,0 a27.5,27.5 0 1,0 55,0 a27.5,27.5 0 1,0 -55,0"
+        android:strokeColor="#A7C2A0"
+        android:strokeWidth="10.9"
+        android:fillColor="#00000000" />
+
+    <path
+        android:pathData="M80,80 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"
+        android:fillColor="#E8C4AE" />
+</vector>

@@ -1,0 +1,46 @@
+# --- Flutter / Dart ---
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.iml
+pubspec.lock.bak
+
+# --- IDE ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Android ---
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+.cxx/
+GeneratedPluginRegistrant.java
+
+# --- Подпись и секреты: НИКОГДА не коммитим ---
+android/key.properties
+android/release-key.jks
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# --- Готовые сборки (публикуются через GitHub Releases, не в git) ---
+dist/
+*.apk
+*.aab
+*.apks
+*.idsig
+*.sha256
+
+# --- ОС и мусор ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

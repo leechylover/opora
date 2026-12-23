@@ -1,0 +1,6 @@
+# Скопируйте в android/key.properties и заполните своими значениями.
+# Файл key.properties и сам ключ (release-key.jks) в git не попадают.
+storePassword=CHANGE_ME
+keyPassword=CHANGE_ME
+keyAlias=opora
+storeFile=../release-key.jks
